@@ -9,9 +9,9 @@ export default {
     '九月十日，教师节。校门口卖花的人从街头排到街尾，一年级的娃娃举着康乃馨往老师怀里塞。六（3）班商量来商量去，最后送的礼物是一个问题——全班把想问陈老师的话合成一句，存进问题银行：“您最想回答、却一直没回答的，是哪个问题？”陈老师没答，她把问题存了回去，说：等你们毕业那天，我答。',
   cover: {
     src: 'images/stories/03.webp',
-    alt: '九月清晨的教室讲台，绿罩衣的老师手里握着一把磨得发亮的旧木尺，尺身上刻着模糊的小字，台下孩子们仰着脸，窗上挂着桂花枝',
+    alt: '九月清晨的教室讲台，穿绿罩衣的老师手里握着一把磨得发亮的旧木尺，台下六个孩子仰着脸，窗台上插着一枝桂花，黑板上方有淡淡的粉笔痕迹',
     description:
-      '中国小学教室的早晨：一位穿洗旧绿罩衣的短发女老师站在讲台上，手里握着一把颜色发暗、边缘磨圆的旧木尺，尺身上刻着浅浅的字迹；讲台上没有花束，只有一只贴着纸条的旧纸盒；孩子们仰着脸，眼睛亮亮的；窗台上插着一小枝桂花，晨光斜照。安静、温暖、带岁月感的画面。',
+      '中国小学教室的早晨：一位穿洗旧绿罩衣、齐肩黑发的女老师站在讲台上，手里握着一把颜色发暗、边缘磨圆的旧木尺；讲台上放着一只旧纸盒和一张空白纸条；台下六个孩子仰着脸，眼睛亮亮的：最前面是别着星星发卡的佳宜、戴圆框眼镜穿橙色火箭T恤的恒之、扎两条低辫子的依菡，后面是穿红色拉链外套的子默、穿浅绿罩衣别蓝格发卡的清和，和穿深蓝海军领外套的程野；窗台上插着一小枝桂花，晨光斜照。安静、温暖、带岁月感的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school classroom in September morning. A short-haired woman teacher in a washed green smock stands at the blackboard holding an old wooden ruler, edges worn smooth, tiny faded carvings on it; no bouquets on her desk, only an old cardboard box with a paper slip; children look up with bright eyes; a sprig of osmanthus in a bottle on the sill, low golden light. Quiet, warm, timeworn, no readable text. 4:3."
   },

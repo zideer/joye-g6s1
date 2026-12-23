@@ -9,9 +9,9 @@ export default {
     '一月十二日，期末考试前一夜。妈妈把文具袋装得明明白白，奶奶说明早炸油条、煮两个鸡蛋，摆成“一百分”。弟弟把他从河堤上捡的幸运石头塞给姐姐，郑重地说：这个，厉害。佳宜把错题本最后翻了一遍，在文具袋上贴了一张小纸条：“单位、看题。”夜里她翻来覆去睡不着，爸爸坐在床边讲了自己当年考前的夜里，说：睡不着不丢人，你已经够认真了。',
   cover: {
     src: 'images/stories/31.webp',
-    alt: '冬夜的儿童房间，台灯下摊着翻开的错题本和一只装好的透明文具袋，扎羊角辫的女孩坐在书桌前，手里捏着一块小小的圆石头；门边探进来一个两岁多小男孩的脑袋，手里攥着被角',
+    alt: '冬夜的儿童房间，台灯下摊着只画着彩色曲线的错题本、透明文具盒和一张空白格子纸，别着星星发卡的女孩捏着一颗小小的灰白圆石头微笑，门边探出两岁多弟弟的脑袋',
     description:
-      '中国家庭的冬夜儿童房：台灯暖黄，书桌上摊着错题本，一支笔搁在本子上；一只透明文具袋装好两支笔、橡皮、尺子和准考证；扎羊角辫的女孩坐在椅子上，捏着一块小小的灰白色圆石头出神；门边探进一个头发蓬乱的小男孩脑袋，抱着小被子；窗外是深蓝色冬夜和邻居家亮着的一两扇窗。安静、紧张、被爱围住的夜晚。',
+      '中国家庭的冬夜儿童房：台灯暖黄，书桌上摊着一本只画着彩色曲线和记号的错题本、一支笔、一只装着笔和橡皮的透明文具盒、一把尺子和几张空白格子纸；一个齐耳短发、别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩坐在书桌前，捏着一颗小小的灰白色圆石头出神；门边探进一个头发有点乱的小男孩，扒着门框好奇地往屋里看；窗外是深蓝色的冬夜和远处楼房亮着的几扇窗。安静、紧张、被爱围住的夜晚。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a child's bedroom on a winter night in China. Warm desk lamp, an open mistake notebook, a pen resting on it; a clear pencil case packed with pens, eraser, ruler and an exam slip; a braided girl sitting, holding a small grey-white round pebble; a tousled toddler's head peeking around the door, clutching a corner of his blanket; deep blue winter night outside with a couple of lit windows. Quiet, nervous, wrapped-in-love night, no readable text. 4:3."
   },

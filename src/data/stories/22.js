@@ -9,9 +9,9 @@ export default {
     '十二月十日，大雾。上学路上，熟悉的街道被雾泡软了，北楼四层像悬在雾里。课间操取消，早读的窗户上，依菡擦出一个小洞往外看。恒之翻出他的格子本：从九月一日算起，今天是上学第一百零一天，而小学剩下的日子，只剩一百九十个格子。下午雾散，樟树一层一层显出来，像谁在宣纸上起笔。放学量影子，那影子长得望不到头——离冬至，还有十二天。',
   cover: {
     src: 'images/stories/22.webp',
-    alt: '浓雾的清晨，小学校园里白茫茫一片，只看得见旗杆顶端的红旗和四层教学楼模糊的轮廓，一个扎羊角辫的女孩站在操场上，身边的樟树只剩一个淡淡的影子，地上的影子拉得很长',
+    alt: '浓雾的清晨，小学校园白茫茫一片，旗杆顶端的红旗是雾里最清楚的颜色，别着星星发卡的女孩穿着米黄绗缝棉袄、围着厚围巾、背着书包独自站在操场上仰头看，地上拖着一道淡淡的长影子',
     description:
-      '中国小学的雾天清晨：白茫茫的浓雾把校园泡得发软，教学楼的轮廓只剩淡淡的灰色剪影，像悬在半空；旗杆顶端一面红旗是雾里最清楚的一点颜色；一个扎羊角辫的女孩背着书包站在操场上，仰头看；近处的樟树只见一层层模糊的树影；地上她的影子被拉得长长的，淡淡的。安静、朦胧、像一张未干的宣纸。',
+      '中国小学的雾天清晨：白茫茫的浓雾把校园泡得发软，淡蓝灰色的教学楼和樟树只剩模糊的轮廓；旗杆顶端一面红旗是雾里最清楚的一点颜色；一个齐耳短发、别着黄色星星发卡、穿米黄绗缝棉袄、围厚米色围巾、背着米色书包、穿黑色雪地靴的女孩独自站在操场上，仰头望着；地上她的影子被拉得长长的，淡淡的。安静、朦胧、像一张未干的宣纸。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a foggy winter morning in a Chinese primary school. Thick white fog softens everything; the four-storey teaching building is a faint grey silhouette floating in haze; a red flag at the top of the flagpole is the clearest color; a braided girl with a schoolbag stands on the playground looking up; a camphor tree rendered as vague layered shapes; her long faint shadow on the ground. Quiet, hazy, like wet rice paper, no readable text. 4:3."
   },

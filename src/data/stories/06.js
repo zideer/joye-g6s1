@@ -9,9 +9,9 @@ export default {
     '九月二十三日，秋分。恒之向全班预告了一个猜想：秋分正午的影子，应该和春分一样长。中午，观测小组在操场上支起尺子、拉直皮尺，测出八十一厘米——和春分的八十一点五厘米只差半厘米。影子走了一年，从八十一到四十三，又回到八十一。吴老师说：先别急着算，你们看见的是太阳在操场上写的一行字。',
   cover: {
     src: 'images/stories/06.webp',
-    alt: '秋分正午的操场上，几个孩子蹲在地上量影子的长度，一根皮尺拉得笔直，粉笔画的刻度和白色的风线，人影短短的踩在脚下',
+    alt: '秋分正午的操场上，几个孩子蹲在地上量影子，皮尺拉得笔直，粉笔在地上画着刻度，戴圆框眼镜的男孩蹲着读尺，女孩们记录、画影子轮廓，人影短短地踩在脚下',
     description:
-      '秋分正午的中国小学操场：阳光高而正，几个孩子的影子几乎踩在自己脚下；一个戴圆框眼镜的男孩蹲着读皮尺，一个女孩在纸上记录，另一个女孩在水泥地上画影子轮廓；粉笔画的测量点、拉直的皮尺、一瓶水；背景是樟树和一排单杠。明亮、专注、带仪式感的科学现场。',
+      '秋分正午的中国小学操场：阳光高而正，几个孩子的影子几乎踩在自己脚下；一个戴圆框眼镜、穿橙色毛衣的男孩蹲着按住黄色皮尺；别着星星发卡、穿白衬衫黄背带裙的女孩跪在地上记录；扎两条低辫子、穿淡紫色上衣和米色裙子的女孩用粉笔在地上画影子轮廓；穿红色外套的男孩俯身压着皮尺，穿浅绿罩衣的女孩抱着一瓶水，穿海军领外套的男孩站在一旁；背景是樟树、单杠和蓝天白云。明亮、专注、带仪式感的科学现场。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school playground at noon on the autumn equinox. Shadows almost underfoot at high noon sun; a boy with round glasses crouches reading a tape measure, a girl records on paper, another girl chalks a shadow outline on concrete; chalk marks, a taut tape, a water bottle; camphor tree and climbing bars behind. Bright, focused, quietly ceremonial science moment, no readable text. 4:3."
   },

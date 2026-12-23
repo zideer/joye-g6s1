@@ -9,9 +9,9 @@ export default {
     '十二月十七日，全校体检。六年级排在最后，医生笑着说：你们是小学的最后一次了。脱鞋量身高，佳宜长到了一百五十四厘米；子默一口气把肺活量吹到全班第一；恒之的左眼降到了四点八，他把“不好看的数据”认真地记进本子；依菡过色觉检查时攥紧了拳头。晚上，弟弟脖子上挂着玩具听诊器，给姐姐“体检”，听完心跳郑重宣布：跳得，很快。',
   cover: {
     src: 'images/stories/24.webp',
-    alt: '学校的体检教室里，孩子们排着队，一个扎羊角辫的女孩光着脚站在身高尺前挺直脊背，穿白大褂的校医按下滑板；旁边桌上摆着视力表箱和肺活量计，一个壮实的男孩正鼓起腮帮子吹气',
+    alt: '学校的体检教室里，别着星星发卡的女孩站在身高尺前挺直脊背，穿白大褂的校医按下滑板；旁边穿红色拉链外套的男孩鼓起腮帮子吹肺活量计，四个孩子拿着体检表排队，桌上摆着画有彩色圆环的视力灯箱',
     description:
-      '中国小学的临时体检教室：课桌拼成检查台，黑板上还留着没擦净的板书；一面量身高的立尺，一个扎羊角辫的女孩光着脚站得笔直，校医按下头顶的滑板；旁边一张桌子摆着视力表灯箱，一个大嗓门的胖男孩憋红了脸吹肺活量计；排队的孩子们有的一只脚穿着鞋一只脚光着，手里攥着折起来的体检表；冬日的光从窗户斜进来。认真、热闹、带一点紧张。',
+      '中国小学的临时体检教室：几排课桌拼成检查区，绿黑板上只留着擦过的粉笔痕；别着黄色星星发卡、穿白衬衫和黄色背带裙、米色短袜和棕色皮鞋的女孩站在立式身高尺前站得笔直，穿白大褂的短发校医低头放下头顶滑板，尺上只有刻度没有数字；旁边一个穿红色拉链外套、内搭黄色太阳T恤、穿带白边深蓝长运动裤的男孩鼓着腮帮子吹肺活量计；四个穿着各色冬外套、卫衣和长裤的孩子拿着只有淡淡横线的体检表排队；桌上的视力灯箱上只有彩色的圆环；还有一台体重秤，窗外是冬天的枝丫。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a temporary health-check room in a Chinese primary school in winter. Desks pushed together, chalkboard still bearing half-erased characters; a stadiometer against the wall, a braided girl standing barefoot, very straight, a school doctor lowering the headpiece; a vision-test light box and a spirometer on another desk; a big boy blowing into the spirometer with red cheeks; queued children each holding a folded health form, some with one shoe on and one off; winter light slanting in. Earnest, lively, slightly nervous, no readable text. 4:3."
   },

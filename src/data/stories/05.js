@@ -9,9 +9,9 @@ export default {
     '九月十九日，班会课。本学期秋游，也是小学最后一次秋游，去哪里？陈老师把决定权交给全班，规则只有一条：提案的人，先站在讲台上讲一分钟。恒之要科技馆的球幕影院，依菡要植物园的写生，程野要看得见水的湿地，子默只说了半句“最后一次”就说不下去了。唱票结果：湿地公园胜出。子默第一个鼓起掌来。',
   cover: {
     src: 'images/stories/05.webp',
-    alt: '秋日午后的教室，黑板上画着三条支线和三个地名，孩子们举手投票，一个男孩站在讲台举着拳头，窗外的樟树开始泛黄',
+    alt: '秋日午后的教室，黑板上画着粉笔的记号和小图，一个穿红色拉链外套的男孩站在讲台举着拳头，孩子们举手投票，窗外的樟树叶里掺进了浅黄',
     description:
-      '中国小学教室的班会投票场面：黑板上用粉笔画着一个简单的投票表格和三张小图（望远镜、画板、芦苇）；孩子们坐得笔直，一片举起的手像小树林；讲台上一个圆脸男孩举着拳头做“一分钟演说”；窗外的樟树叶子里掺进了浅黄。热闹、认真、带着选举日的兴奋感。',
+      '中国小学教室的班会投票场面：一个穿红色拉链外套、内搭黄色太阳图案T恤的男孩站在讲台旁，举着拳头做“一分钟演说”，脖子上挂着哨子；穿绿罩衣的老师拿着粉笔含笑站在一旁；台下一片举起的手，别着星星发卡的佳宜坐在最前面举手，戴圆框眼镜的恒之、扎两条低辫子的依菡、穿浅绿罩衣的清和和穿海军领外套的程野都举着手；黑板上只有粉笔的记数和望远镜、画板、芦苇、小星星等小图；窗外的樟树叶里掺进了浅黄。热闹、认真、带着选举日的兴奋感。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school classroom during a class vote in early autumn. On the blackboard a chalk tally table and three tiny icons; a forest of raised hands among the children; a round-faced boy on the podium raises his fist mid-speech; camphor leaves outside the window show flecks of yellow. Lively, earnest, election-day excitement, no readable text. 4:3."
   },

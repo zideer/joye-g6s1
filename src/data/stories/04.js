@@ -9,9 +9,9 @@ export default {
     '九月十五日，学校“大手拉小手”结对：六（3）班认领一（2）班。佳宜分到一个小女孩江朵朵——第一天上学的哭包，攥人只攥两根手指。从此，朵朵课间会爬上四楼找“姐姐”，秋天的手抄报要姐姐画边框，鞋带散了也要姐姐系。佳宜第一次尝到“看不住一个小孩”的慌张，也第一次明白：长大，是有朝一日你成了别人的“北”。',
   cover: {
     src: 'images/stories/04.webp',
-    alt: '秋天的校园走廊，扎马尾的大女孩弯下腰给一个背大书包的一年级小女孩系鞋带，小女孩一只手攥着大姐姐的两根手指，窗外樟树光影斑驳',
+    alt: '初秋的校园走廊，穿白衬衫和黄色背带裙的女孩蹲下来给穿粉色外套、背卡通大书包的一年级小女孩系鞋带，樟树的光影斑驳地落在水磨石地面上',
     description:
-      '中国小学的秋天走廊：一个扎马尾的六年级女孩蹲下来，给一个背着大得夸张的书包的一年级小女孩系鞋带；小女孩一只手紧紧攥着大姐姐的两根手指，仰着脸；走廊窗外樟树的叶影斑斑驳驳落在水磨石地面上，远处有值日生在擦窗。温柔、日常、带着笑意的画面。',
+      '中国小学的初秋走廊：一个齐耳短发、别着黄色星星发卡、穿白色短袖衬衫和黄色背带裙的六年级女孩蹲下来，给一个齐下巴短发、戴红色小发卡、穿粉色外套、背着印有卡通小兔的大书包的一年级小女孩系鞋带；小女孩低头看着大姐姐的手；走廊窗外樟树的光影斑斑驳驳落在水磨石地面上。温柔、日常、带着笑意的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school corridor in early autumn. A ponytail sixth-grade girl crouches to tie the shoelace of a tiny first-grader whose schoolbag looks huge on her; the little girl grips two of the older girl's fingers with one hand, face upturned; dappled camphor-tree shadows on terrazzo floor; a window cleaner faint in the distance. Tender, everyday, smiling, no readable text. 4:3."
   },

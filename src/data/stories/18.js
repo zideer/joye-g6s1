@@ -9,9 +9,9 @@ export default {
     '十一月二十七日，依菡主编小学最后一期黑板报。她定的主题是“六年”，把版面分成四块：樟树的四季、四叶草小队、问题银行、教室地图。画到樟树的冬，她停下了——“再画，就画完了。”佳宜提笔在角落里写下三个字：未完待续。粉笔灰落在灯下像雪。陈老师拍下整面黑板。后来依菡把黑板报又原样缩小，抄进了速写本。',
   cover: {
     src: 'images/stories/18.webp',
-    alt: '初冬黄昏的教室里，一个女孩站在凳子上画黑板报，黑板上画着四季的樟树、四叶草和一个小小的纸盒，粉笔灰在窗边的光里飘，几个同学仰头看着',
+    alt: '初冬黄昏的教室里，扎低辫子、穿淡紫色毛衣的女孩站在凳子上往黑板画樟树，别着星星发卡的女孩踮脚递粉笔，黑板上是四季樟树、四叶草、小纸盒和教室平面图，清和抱着彩色小册子，恒之坐在课桌边',
     description:
-      '中国小学教室的午后：一面大黑板上画满了彩色粉笔画——四块树冠表现四季的樟树、中间一株四叶草、角落一只贴着纸条的小纸盒、一幅小小的教室平面图；一个扎低辫子的女孩站在板凳上，踮脚画最后一片叶子；几个同学在下面递粉笔、仰头看；窗光斜进来，粉笔灰在光柱里像雪。安静、专注、带着惜别感的画面。',
+      '中国小学教室的午后：一面大黑板上画满彩色粉笔画——四块树冠表现四季的樟树、一株四叶草、一只贴着纸条的小纸盒、一幅小小的教室平面图；扎两条低辫子、穿淡紫色毛衣和米色裙子的女孩站在木凳上，踮脚画樟树；别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩伸手递粉笔；穿浅绿罩衣、别蓝格发卡的清和抱着一摞彩色小册子；戴圆框眼镜、穿橙色毛衣的恒之坐在课桌边抱着手臂看；窗光斜进来，粉笔灰在光柱里像雪，窗外枝丫光秃。安静、专注、带着惜别感的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school classroom on a winter afternoon. A large blackboard covered in colorful chalk drawings — a camphor tree in four seasonal crowns, a four-leaf clover at the center, a little cardboard box in one corner, a tiny classroom map; a girl with low braids stands on a stool finishing the last leaf; classmates below hand up chalk and watch; window light cutting a beam with chalk dust like snow. Quiet, focused, gently wistful, no readable text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '十月十四日，秋游。二十分钟的班车，全班抢窗边的座位；湿地公园的栈道浮在水上，像一条长长的、会呼吸的路。依菡在芦苇荡里画光了半本速写，恒之数出七种水鸟，子默背着全班的口粮像一座会走的小山。返程的大巴上，不知谁说了一句“这是小学最后一次秋游”，车厢安静了两秒，然后有人起了个头，四十个人一直唱到嗓子发哑。',
   cover: {
     src: 'images/stories/08.webp',
-    alt: '秋天湿地的木栈道上，一群孩子背着书包往前走，两边是金色的芦苇荡和静水，远处几只白鹭掠过水面，天上的云很高',
+    alt: '秋天湿地的木栈道上，六个孩子背着书包往前走，最前面的男孩指着前方，两旁是金色的芦苇荡和静水，远处一只白鹭掠过水面，高云淡淡',
     description:
-      '中国湿地公园的秋日午后：一条浮在水面上的木栈道伸向远方，一群背书包的小学生走在上面，最前面的男孩背着鼓鼓的野餐锅具；两侧金色芦苇一望无际，水面倒映高远的秋云，几只白鹭掠过；栈道边的观鸟塔剪影。明亮、辽阔、金色的秋游之日。',
+      '中国湿地公园的秋日午后：一条木栈道伸向远方，六个小学生走在上面：最前面穿红色拉链外套的男孩伸手指向前方，背包上绑着小锅；穿米色开衫和黄色背带裙的女孩背着帆布包；扎两条低辫子、穿淡紫色毛衣的女孩抱着本子；戴圆框眼镜、穿橙色毛衣的男孩捧着打开的书；穿浅绿罩衣的女孩和穿海军领外套的男孩跟在旁边；身后还有同学的身影；两侧金色芦苇一望无际，水面倒映高远的秋云，一只白鹭掠过；远处栈道边的观鸟塔。明亮、辽阔、金色的秋游之日。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese wetland park in golden autumn. A floating wooden boardwalk stretches ahead, a class of schoolchildren with backpacks walking along it, the lead boy carrying bulging picnic gear; endless golden reeds on both sides, still water mirroring high autumn clouds, egrets skimming the surface; a birdwatching tower silhouette. Bright, vast, golden field-trip day, no readable text. 4:3."
   },

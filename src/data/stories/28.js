@@ -9,9 +9,9 @@ export default {
     '十二月三十一日，班里开元旦联欢会。清和念了问题银行年报：本学期新存八十一问，现存二百五十七问。恒之让人随意报日期考他星期几，子默报出“二〇三二年一月十六日”，恒之说：星期五，结业式那天——教室静了一静。陈老师给每人发一张纸条，写下“明年今天，我想对你说”，存进盒子，明年寄到初中。夜里跨年，弟弟撑到十点就睡着了，手里还攥着糖；零点，烟花响起来，二〇三一年的最后一页，翻了过去。',
   cover: {
     src: 'images/stories/28.webp',
-    alt: '元旦联欢会前夜的教室：黑板上写着福字和年份，彩带和气球挂满天花板，课桌拼成长桌摆着橘子瓜子；一个扎羊角辫的女孩坐在窗边写纸条，窗外远处有零星的烟花在夜空绽开',
+    alt: '元旦联欢会的教室里，黑板上画满粉笔的灯笼、烟花和彩带，课桌围成一圈摆着橘子、瓜子和糖，别着星星发卡的女孩在窗边写小纸条，穿红色外套的男孩和扎低辫子的女孩笑作一团，气球飘在墙边，窗外深蓝夜色里绽着一小簇烟花',
     description:
-      '中国小学教室里的元旦联欢会：黑板上画着灯笼和歪歪扭扭的福字，彩带从灯管上垂下来，几个气球贴在墙边；课桌拼成一圈，摆着橘子、瓜子和糖；一个扎羊角辫的女孩坐在窗边，面前摊着一张小纸条，正一笔一笔地写；窗外是深蓝的夜空，远处小小的一簇烟花刚刚绽开；同学们有的在笑闹，有的在收拾。热闹的尾巴、安静的角落、一年将尽的气氛。',
+      '中国小学教室里的元旦联欢会：黑板上画着粉笔的灯笼、烟花、星星和彩云，没有字；彩带从天花板垂下来，几串气球飘在墙边；课桌围成一圈，桌上摊着橘子、瓜子、糖和花花绿绿的糖纸；一个齐耳短发、别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩坐在窗边，低头用铅笔写一张小纸条；穿红色拉链外套、内搭黄色T恤的男孩和扎两条低辫子、穿淡紫色毛衣的女孩在桌边笑得开心，周围同学也在笑闹；窗外是深蓝的夜空，远处一小簇烟花刚刚绽开。热闹的尾巴、安静的角落、一年将尽的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school classroom during a New Year party at dusk. Chalkboard decorated with lanterns and a clumsy lucky character, colored ribbons hanging from the lamps, balloons taped to the wall; desks pushed into a circle with oranges, melon seeds and candies; a braided girl by the window writing on a small slip of paper; deep blue night sky outside with a tiny burst of fireworks far away; classmates laughing or tidying up. The tail of festivity, one quiet corner, end-of-year mood, no readable text. 4:3."
   },

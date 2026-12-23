@@ -9,9 +9,9 @@ export default {
     '九月五日，星期五，问题银行复业上账。开学第一周的最后一次班会，纸盒重新开封：恒之的影子本记了整整六十二天，依菡画满一本夏天，清和读完了《森林报》，程野从大连带回一小瓶海水。佳宜念了暑假的第一个问题“云走了以后去了哪里”，她查到了答案，却发现答案圈得住水，圈不住“走”。最后，她把新问题存进了银行：六年级的问题，会不会不一样？',
   cover: {
     src: 'images/stories/02.webp',
-    alt: '午后的教室讲台上，一只贴着“问题银行”纸条的旧纸盒重新打开，孩子们围坐，桌上有影子本、画册、小玻璃瓶和一摞修好的旧书，窗外樟树浓绿',
+    alt: '开学后的教室讲台上，一只旧纸盒敞开，里面立着一张画着问号的卡片，穿绿罩衣的老师含笑站在一旁，六个孩子围在桌边，桌上摆着一只装海水的小玻璃瓶',
     description:
-      '中国小学教室的班会课：讲台上一只牛皮纸包的硬纸盒重新打开，盒盖上贴着写有“问题银行”的纸条；孩子们围坐成一圈，桌上摊着一本画满数字的本子、一本夏季画册、一只装海水的小玻璃瓶、几本修好的旧书；阳光斜进来，粉笔灰在光里浮动。温暖、郑重、满满当当的画面。',
+      '中国小学教室的班会课：讲台上一只旧纸盒敞开着，盒里立着一张画着大问号的卡片；穿洗旧绿罩衣的老师含笑站在一旁；六个孩子围在桌边，有人捧着旧书，脖子上挂着放大镜，有人背着书包；桌角放着一只装海水的小玻璃瓶；阳光从窗口斜进来。温暖、郑重、满满当当的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school classroom class-meeting in early autumn afternoon. An old cardboard box wrapped in kraft paper sits open on the teacher's desk, a paper slip on the lid; children sit in a loose circle; on desks a notebook full of numbers, a summer sketchbook, a tiny glass bottle of seawater, repaired old books; low golden sunlight, floating chalk dust. Warm, ceremonial, abundant, no readable text. 4:3."
   },

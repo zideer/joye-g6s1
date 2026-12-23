@@ -9,9 +9,9 @@ export default {
     '一月十四日，考完试的第二天，学校不上课。小队五个人在河堤上见了面：子默为那道单位换算的题垂头丧气，恒之带着他的本子，说离毕业还剩一百五十五天。第一次，五个人认认真真地谈起初中的去处：两拨人，两所学校。说到最后谁也笑不出来，是子默一句“那以后谁抄谁的作业”把大家逗醒。恒之提议：问题银行开分行，一人带一本，暑假对账。程野说：水不回头，可水认得海。',
   cover: {
     src: 'images/stories/33.webp',
-    alt: '冬天傍晚的河堤上，五个小学生并排坐在石阶上，看河面上一层薄薄的浮冰和远处枯黄的芦苇，他们穿着各色棉袄，头顶是一整片橘红色冬日的晚霞，河水静静向东流',
+    alt: '冬天傍晚的河堤上，五个穿着棉袄的孩子并排坐在石阶上，穿红色棉服的男孩晃着腿，别着星星发卡的女孩抱着膝盖，戴圆框眼镜的男孩捧着本子，依菡和程野坐在后面，身后是结着冰的河面和橘红的落日',
     description:
-      '中国城市冬日的河边：五个穿棉袄的孩子并排坐在石阶上，两个男孩晃着腿，一个女孩抱着膝盖；河面泛着薄薄的青灰色，靠岸结着一层碎冰，芦苇枯黄，被风吹成一片斜；夕阳低低地贴着地平线，把半边天烧成橘红；河对岸的楼影和树影连成一片。安静、辽阔、有点酸涩的温暖。',
+      '中国城市冬日的河边：五个孩子全都穿着厚厚的棉袄坐在石阶上，穿红色棉服、深蓝长裤的男孩笑着晃腿，别着黄色星星发卡、穿米黄绗缝棉袄、围米色围巾的女孩抱着膝盖，戴圆框眼镜、穿橙色棉服、围灰色围巾的男孩把本子摊在膝上，扎两条低辫子、系红头绳、穿淡紫色棉服的女孩坐在后面，又高又瘦、穿深蓝棉服的程野坐在石阶最高处；身后的河面泛着青灰，靠岸结着碎冰，芦苇枯黄，落日低低地贴着地平线，把天空染成橘红，对岸连成一片深色。安静、辽阔、有点酸涩的温暖。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a winter riverbank in a Chinese city at dusk. Five children in padded coats sitting side by side on stone steps, two boys swinging their legs, a girl hugging her knees; the river pale blue-grey with broken ice near the bank, withered golden reeds leaning in the wind; the sun low on the horizon burning half the sky orange; buildings and trees of the far bank in one dark line. Quiet, spacious, a little wistful warmth, no readable text. 4:3."
   },

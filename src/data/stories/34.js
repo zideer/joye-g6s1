@@ -9,9 +9,9 @@ export default {
     '一月十五日，评卷日，学校不上课。上午家里的空气悬着，群里消息乱飞；下午妈妈接到陈老师的电话：语文九十六，数学九十七，作文写得让她“在办公室笑出了声”。挂了电话，佳宜把成长档案袋倒出来，翻出陈老师六年写的六封信。六封信，笔迹从蓝圆珠笔变成黑钢笔，评语一年一个样，可每一封的结尾，都是同一句：继续问问题。那天晚上，她第一次给老师写了回信。',
   cover: {
     src: 'images/stories/34.webp',
-    alt: '冬日下午的窗边，扎羊角辫的女孩盘腿坐在床上，膝上摊着一只牛皮纸档案袋，六封字迹不同的短信纸铺在被子上，她手里捏着一封正在读，窗外的阳光斜斜落在信纸上',
+    alt: '冬日下午的卧室里，别着星星发卡的女孩盘腿坐在床上，膝边放着一只磨旧的牛皮纸档案袋，被子上摊着六张字迹淡淡、边角卷起的旧信纸，她正捧着一封读得入神，窗台上放着一颗小石头和一只橘子',
     description:
-      '中国家庭的冬日午后：女孩盘腿坐在床上，膝边是一只磨旧的牛皮纸档案袋，袋口还粘着一角透明胶；六张信纸摊在被子上，有的纸边已经发黄卷起，字迹深浅不一；她手里展开一封，看得入神；阳光斜斜穿过窗户，落在信纸和她的手指上；窗台上摆着一块小石头和一只橘子。安静、明亮、被时间包围的午后。',
+      '中国家庭的冬日午后：一个齐耳短发、别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩盘腿坐在床上，手里展开一张信纸，看得入神；膝边是一只磨旧的棕色牛皮纸档案袋；被子上摊着六张旧信纸，有的纸边发黄卷起，纸上只有淡淡的、看不成字的铅笔痕；金色的阳光斜斜穿过窗户，落在信纸和她的手指上；窗台上摆着一颗小小的灰白石头和一只橘子。安静、明亮、被时间包围的午后。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a girl's bedroom on a winter afternoon in China. A braided girl sitting cross-legged on the bed, a worn kraft-paper portfolio beside her knee with a corner of tape; six letter sheets spread on the quilt, some yellowed and curled at the edges, ink in different shades; she holds one open, absorbed; afternoon sunlight slanting across the papers and her fingers; a small pebble and an orange on the windowsill. Quiet, bright, an afternoon wrapped in time, no readable text. 4:3."
   },

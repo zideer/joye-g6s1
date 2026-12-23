@@ -9,9 +9,9 @@ export default {
     '一月十三日，期末考试。桌子拉开，单人单桌，监考的是外班老师。佳宜记着自己纸条上的三条：单位、看题、别慌。前面一路顺利，直到最后一道应用题——数除不尽，小数点后头没完没了。她算了三遍，忽然明白了：题没有错，她也没有错，是这个数本来就除不尽。收卷后走廊上一片对答案的哀嚎，子默又栽在单位上。只有佳宜没问、也没听——她第一次忍住了对答案。',
   cover: {
     src: 'images/stories/32.webp',
-    alt: '冬天的考场教室，课桌拉开成单人单桌，孩子们低头答卷，一个扎羊角辫的女孩咬着笔杆，皱着眉盯着最后一道题，窗外光秃的树枝贴着玻璃，阳光在地板上划出一道亮线',
+    alt: '冬天的考场教室，课桌拉成单人单桌，别着星星发卡的女孩咬着笔杆皱着眉盯着卷子，草稿纸上只有抽象的算式草稿，讲台边站着穿深色大衣的陌生女老师，旁边放着一沓密封的信封，窗外光秃的枝丫映着冬阳',
     description:
-      '中国小学的冬日考场：课桌拉开成单人单桌，中间留出过道；孩子们低头答卷，笔尖疾走；一个扎羊角辫的女孩微微咬着笔杆，皱着眉，草稿纸上写满竖式；窗外光秃的枝丫贴着玻璃，低低的冬阳在地板上划出一道亮线；讲台上一位不认识的老师坐着，面前摆着密封的试卷袋。安静、紧绷、能听见秒针的气氛。',
+      '中国小学的冬日考场：课桌拉开成一行行，孩子们穿着冬日的毛衣和开衫低头答卷；近处一个别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩微微咬着笔杆，皱着眉，她面前摊着只有横线的卷子，草稿纸上只有抽象的曲线和涂画；讲台后站着一位四十来岁、齐肩黑发、穿深色呢大衣的陌生女老师，旁边摆着一沓密封的空白信封；窗外光秃的树枝映着蓝天，低低的冬阳洒进教室。安静、紧绷、能听见秒针的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school exam room in winter. Desks separated into single rows with a wide aisle; children bent over papers, pens flying; a braided girl biting her pen lightly, frowning at the last problem, her scratch sheet full of long division; bare branches against the window glass, low winter sun drawing a bright line on the floor; an unfamiliar teacher seated at the podium beside sealed exam envelopes. Quiet, tense, you can almost hear the clock, no readable text. 4:3."
   },

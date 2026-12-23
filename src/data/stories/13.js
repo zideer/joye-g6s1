@@ -9,9 +9,9 @@ export default {
     '十月三十一日晚上的家长会，陈老师第一次把“初中”两个字放到了台面上。周一回家，妈妈没有问成绩，只在睡前问佳宜：“你想去哪个初中？”佳宜第一次发现，初中不是一个词，是一张真实的学区图、一排排时间表。她把新问题存进银行：“初中的教室，在几楼？”恒之把它登记成“初中类”的第一问。尾声：门开了一条缝，缝里有光。',
   cover: {
     src: 'images/stories/13.webp',
-    alt: '深秋夜晚的客厅，餐桌上一张摊开的学区地图和一张报名时间表，妈妈和一个女孩坐在灯下，窗外夜色里有一盏路灯亮着',
+    alt: '深秋夜晚的客厅，灯下餐桌摊着一张画满路线的地图，别着星星发卡的女孩伏在桌上用铅笔标注，妈妈托着腮微笑，桌边放着一只冒热气的杯子和一张空白的格子纸',
     description:
-      '中国普通人家的深秋夜晚客厅：餐桌上一张摊开的城市学区地图，旁边一张印着时间表的纸；妈妈和一个六年级女孩相对而坐，灯光暖黄；窗外小区的路灯亮着，几片黄叶贴在玻璃上；旁边的书架塞满书。安静、认真、带一点郑重气氛的画面。',
+      '中国普通人家的深秋夜晚客厅：餐桌上摊开一张画着道路、河流和街区的城市地图（只有图形，没有可读的地名），旁边放着一张空白格子纸；妈妈梳着低发髻、穿米色开衫，托着腮微笑地看着，手边一只冒着热气的杯子；别着星星发卡、穿米色开衫和黄色背带裙的女孩俯身用铅笔在地图上圈画；书架塞满书，窗外的路灯照着几片黄叶，室内灯光暖黄。安静、认真、带一点郑重气氛的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an ordinary Chinese living room on a late-autumn night. A city school-district map spread on the dining table beside a sheet of schedule; a mother and her sixth-grade daughter sit across from each other under warm lamplight; outside the window a streetlamp glows, yellow leaves stuck to the glass; bookshelves full of books. Quiet, earnest, gently solemn, no readable text. 4:3."
   },

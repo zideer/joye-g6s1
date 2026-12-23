@@ -9,9 +9,9 @@ export default {
     '十月二十七日，运动会报名。这是小学最后一次运动会，报名表却和往年一样只有那么几个空格。子默盯住实心球要冲十米，程野报了八百米，依菡咬着牙报了跳远。四百米那一栏空了三天，最后一棒的位置谁都不肯接——佳宜想起一年级时被套圈的自己，在纸上写下名字。放学后操场一人一半：子默扔球，她跑圈。',
   cover: {
     src: 'images/stories/11.webp',
-    alt: '秋日傍晚的操场，落日在跑道尽头，一个女孩在跑道上练习起跑，影子被拉得很长，远处一个男孩在扔实心球，看台上空荡荡的',
+    alt: '深秋傍晚的操场，别着星星发卡的女孩在跑道上压低身子练习起跑，影子被拉得很长，远处穿红色外套的男孩举着实心球，看台空荡荡的，天边云是玫瑰色的',
     description:
-      '中国小学操场的深秋傍晚：跑道在夕阳下拉成金红色，一个扎马尾的女孩压低身子练习起跑，影子长长地拖在跑道上；远处投掷区，一个壮实的男孩举起实心球；看台空着，樟树的影子铺了一半操场；天边云是玫瑰色的。安静、用力、带坚持感的训练画面。',
+      '中国小学操场的深秋傍晚：跑道在夕阳下拉成金红色，一个齐耳短发、别着黄色星星发卡、穿白色长袖上衣和黄色背带裙的女孩压低身子练习起跑，影子长长地拖在跑道上；远处投掷区，一个穿红色拉链外套、内搭黄色T恤的男孩举起实心球；看台空着，跑道边放着几个标志桶和跳绳；天边的云是玫瑰色的。安静、用力、带坚持感的训练画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school track at late-autumn sunset. A ponytail girl crouches in a starting pose, long shadow trailing on the red track; far away in the throwing zone a sturdy boy lifts a medicine ball; empty bleachers, camphor shadows across half the field; rose-tinged clouds on the horizon. Quiet, effortful, persevering practice scene, no readable text. 4:3."
   },

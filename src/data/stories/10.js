@@ -9,9 +9,9 @@ export default {
     '十月二十三日，霜降。今年第一场像样的霜，铺在草地上、车顶上、樟树叶子上。上学路上，佳宜踩着霜走，想起这六年里自己看霜的眼光：一年级以为是雪，三年级以为是盐，六年级才知道是夜里没睡的水汽。晨跑启动，四十个人的白气像四十列小火车。恒之带放大镜去看霜花，依菡的笔下，霜是一碰就化的白。太阳一高，霜全走了——它没有消失，它去当了水。',
   cover: {
     src: 'images/stories/10.webp',
-    alt: '霜降清晨的校园草地，薄薄一层白霜铺在草叶上，几个孩子哈着白气在操场慢跑，一个男孩蹲下来用放大镜看霜花，初升的太阳把霜面照得发亮',
+    alt: '霜降清晨的校园草地，戴圆框眼镜、围灰围巾的男孩蹲下来用放大镜看霜，扎两条低辫子的女孩坐在小凳上速写，别着星星发卡的女孩跪在草地上伸出手，远处同学哈着白气慢跑',
     description:
-      '中国小学的秋末清晨：草地上铺着一层薄霜，草叶边缘镶着白边；操场上，一队小学生哈着白气慢跑；一个戴圆框眼镜的男孩蹲在草地边，用放大镜看霜；朝阳斜照，霜面泛着细碎的光；背景是樟树，叶子半黄，空气清冽。清冷、明亮、带白气的清晨。',
+      '中国小学的秋末清晨：草地上铺着一层薄霜，草叶边缘镶着白边；一个戴圆框眼镜、穿橙色毛衣、围灰色围巾的男孩蹲在草地边，用放大镜看霜；扎两条低辫子、穿淡紫色毛衣和米色裙子的女孩坐在小凳上对着半黄的樟树速写；别着星星发卡、穿米色开衫和黄色背带裙、围着围巾的女孩跪在草地上，两手轻轻伸向草叶；远处一队同学哈着白气慢跑；朝阳斜照，霜面泛着细碎的光。清冷、明亮、带白气的清晨。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school playground on a frosty late-autumn morning. Thin white frost rimming every grass blade; a queue of schoolchildren jogging with visible breath mist; a boy with round glasses crouches with a magnifying glass over the frost; low sun making the frost glitter; half-yellow camphor tree behind; crisp cold air. Bright, chilly, breathing morning, no readable text. 4:3."
   },

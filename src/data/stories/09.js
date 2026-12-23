@@ -9,9 +9,9 @@ export default {
     '十月二十日中午，一（2）班的江朵朵不见了。她趁午休独自爬上四楼，去“姐姐的教室”找佳宜，却在四层走廊尽头迷了路，抱着书包坐在六（3）班门口哭。全校找了二十分钟，佳宜在门口找到她。那一刻佳宜忽然想起：六年前，她也在操场上迷过路，也是一个六年级的姐姐把她牵回来的。角色悄悄换了位置——这一次，她是“那个姐姐”。',
   cover: {
     src: 'images/stories/09.webp',
-    alt: '秋日午后的四层走廊尽头，一个小女孩抱着大书包坐在教室门口，眼睛红红的，一个扎马尾的大女孩从走廊那头蹲下来张开双臂',
+    alt: '秋日午后的四层走廊尽头，一个穿粉色外套的一年级小女孩抱着大书包缩坐在教室门边，眼圈红红的，走廊另一头，别着星星发卡的女孩蹲下来张开双臂',
     description:
-      '中国小学四层的走廊尽头：一个背着大得不成比例的卡通书包的一年级小女孩缩坐在六（3）班门边，眼睛红红；走廊那头，一个扎马尾的六年级女孩半蹲着张开双臂；午后的阳光把走廊切成明暗相间的条纹，磨石子地面有光斑；窗外樟树叶泛黄。紧张的余温之后，温柔的大团圆画面。',
+      '中国小学四层的走廊尽头：一个留齐下巴短发、戴红色小发卡、穿粉橘色外套、背着印有卡通小兔的大书包的一年级小女孩缩坐在教室门边，抱着膝盖，眼圈红红；走廊那头，一个齐耳短发、别着黄色星星发卡、穿米色开衫和黄色背带裙的六年级女孩蹲下来张开双臂；午后的阳光把走廊切成一条条光带落在磨石子地面上，窗外落叶飘过，樟树叶泛黄。紧张过后，温柔的大团圆画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, the far end of a Chinese primary-school fourth-floor corridor. A tiny first-grader with an oversized cartoon backpack sits curled by a classroom door, eyes red; at the other end of the corridor a ponytail sixth-grade girl crouches with arms open; afternoon light cuts the corridor into stripes of light and shade on terrazzo floor; yellowing camphor leaves outside. Tender reunion after worry, no readable text. 4:3."
   },

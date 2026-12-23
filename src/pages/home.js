@@ -35,7 +35,7 @@ const hero = () => `
 
     <div class="hero__visual">
       <div class="hero__image-wrap">
-        <img src="${asset('images/hero/hero.webp')}" alt="于佳宜背着书包站在北楼顶层的窗边，窗外是一棵枝叶浓密的大樟树和初冬的天空，阳光落在窗台上" width="1792" height="1024" fetchpriority="high" />
+        <img src="${asset('images/hero/hero.webp')}" alt="于佳宜背着米色书包站在北楼顶层的窗边，窗外是一棵枝叶浓密的大樟树，阳光落在摊着本子和铅笔的窗台上" width="1792" height="1024" fetchpriority="high" />
         <span class="hero__sticker hero__sticker--top">${icon('sun')} ${site.hero.stickerTop}</span>
         <span class="hero__sticker hero__sticker--bottom">${icon('clover')} ${site.hero.stickerBottom}</span>
       </div>
@@ -97,7 +97,7 @@ const newFriendFeature = () => {
       </div>
       <div class="intro__grid">
         <figure class="intro__portrait">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的浅色地垫上，两岁多的男孩扶着沙发站着，脚边散着第二册问题本和一只黄绿色的球" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，穿米色针织衫和棕色裤子的小男孩踮着脚竖起一根手指仰头说着什么，姐姐蹲下来和他平视，手里拿着问题本和笔，脚边滚着一只黄绿色的球" width="1024" height="768" loading="lazy" />
           <figcaption>地垫 · 于清华问“为什么”的地方</figcaption>
         </figure>
         <div class="intro__copy">
@@ -291,7 +291,7 @@ const twoWorlds = () => `
     <div class="world-grid">
       <article class="world-card">
         <div class="world-card__image">
-          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，两岁多的男孩仰头问“为什么”，姐姐蹲下来和他平视，手里拿着问题本" width="1024" height="768" loading="lazy" />
+          <img src="${asset('images/scenes/play-mat.webp')}" alt="客厅的地垫上，穿米色针织衫和棕色裤子的小男孩踮着脚竖起一根手指仰头说着什么，姐姐蹲下来和他平视，手里拿着问题本和笔，脚边滚着一只黄绿色的球" width="1024" height="768" loading="lazy" />
         </div>
         <div class="world-card__body">
           <span class="tag" style="--tag-color:#B98A3E;--tag-soft:#FBF0D7">在家里</span>

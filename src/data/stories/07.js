@@ -9,9 +9,9 @@ export default {
     '十月一日，国庆节，也是中秋节——两个节日落在同一天。早上，社区在小广场升旗，爷爷拄着拐杖带弟弟去看；上午全家上街买月饼，弟弟第一次吃月饼，把蛋黄抠下来当月亮；晚饭桌上爷爷说“人齐了，就是节”；傍晚河堤赏月，弟弟问“月亮为什么跟着我们走”。一天里，升起两个圆：一个是红的，一个是白的。',
   cover: {
     src: 'images/stories/07.webp',
-    alt: '秋夜的河堤上，一家人中间坐着两岁多的小男孩，奶奶抱着他，远处城市的灯和一面飘扬的国旗剪影，一轮十六的圆月挂在天上，河水铺着银光',
+    alt: '秋夜的河堤上，白发的爷爷拄着拐杖，奶奶抱着两岁多的弟弟指月亮，爸爸妈妈和别着星星发卡的女孩围在石凳边，一轮圆月挂在城市灯火上方，河面铺着月光',
     description:
-      '中国城市河堤的秋夜：一家三代坐在堤边的长椅上，奶奶怀里抱着一个两岁多的小男孩；远处城市灯火和河面上银色月光；路灯杆上一面国旗在晚风里舒展；天上一轮又圆又亮的月亮悬在楼群上方；堤下树叶开始泛黄。团圆、安静、辽阔的秋夜。',
+      '中国城市河堤的秋夜：一家三代在堤边的石凳旁赏月，白发的爷爷穿着深色外套、拄着拐杖，灰白头发盘成髻的奶奶穿着花色针织开衫，抱着穿米色针织衫和米色马甲的小孙子，他伸手指着天上；妈妈穿着米色开衫站在后面，爸爸戴着眼镜、穿浅蓝色卫衣；别着星星发卡、穿米色开衫和黄色背带裙的女孩坐在石凳上仰头看；远处城市灯火和河面上银色的月光，路灯杆上一面红旗在晚风里舒展，天上一轮又圆又亮的月亮，堤下的树叶开始泛黄。团圆、安静、辽阔的秋夜。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese city riverside embankment on an autumn night. Three generations of a family sit on a bench, grandmother holding a toddler; distant city lights and silver moonlight on the river; a national flag on a lamp post flutters in the evening breeze; a big round moon above the rooftops; yellowing leaves below the embankment. Reunion, quiet, vast autumn night, no readable text. 4:3."
   },

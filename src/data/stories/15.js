@@ -9,9 +9,9 @@ export default {
     '十一月十一日，学校给毕业班发下一个牛皮纸档案袋，要求把六年的“证据”装进去。佳宜翻箱倒柜：一年级的拼音本、二年级的看图写话、三年级弟弟出生那年的日记、四年级的错题本、五年级的问题本。程野的档案薄，因为他五年级才转来，他说“我的档案薄，故事不少”。陈老师说，还差最后一样：一封写给自己的信，毕业前再封口。',
   cover: {
     src: 'images/stories/15.webp',
-    alt: '初冬的房间里，地板上摊开一只牛皮纸档案袋和一摞旧本子，一个女孩坐在地毯上翻着拼音本，旁边一个两岁多的小男孩趴着看，窗外天色发蓝',
+    alt: '初冬的房间里，别着星星发卡的女孩盘腿坐在地毯上，捧着一本棕色旧本子读，两岁多的弟弟趴在她旁边，指着摊开的旧相册，地上散着画着淡线的小纸片，窗外天色发蓝',
     description:
-      '中国家庭的初冬房间：地板上摊开一只牛皮纸档案袋，旁边一摞各式旧本子——拼音本、田字格、错题本；一个扎马尾的六年级女孩坐在地毯上翻看，笑得温柔；一个两岁多的小男孩趴在她旁边，指着本子上的图画；暖黄台灯照着，窗外初冬暮色。温暖、怀旧、满满回忆的画面。',
+      '中国家庭的初冬房间：一个齐耳短发、别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩盘腿坐在地毯上，捧着一本棕色旧笔记本低头读；一个穿米色毛衣和棕色裤子的幼儿趴在她旁边，伸手指着一本摊开的旧相册，相册里有黑白老照片；地上散着几张印着淡淡图画和黑白照片的小纸片；暖黄的台灯照着，书架立在墙边，窗外初冬暮色深蓝。温暖、怀旧、满满回忆的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese child's bedroom on an early-winter evening. A kraft-paper portfolio folder spread on the floor beside stacks of old notebooks — pinyin books, grid notebooks, an error-correction book; a ponytail sixth-grade girl sits on the rug leafing through them with a soft smile; a toddler lies beside her pointing at a drawing; warm desk lamp, blue winter dusk outside. Nostalgic, tender, abundant memory, no readable text. 4:3."
   },

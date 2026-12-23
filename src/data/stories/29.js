@@ -9,9 +9,9 @@ export default {
     '一月六日，小寒。这是一年里最冷的时候，寒潮把青禾市冻得咔咔响：河面结冰，教室的暖气只温吞吞的，写字的手一会儿就僵。食堂抬来一桶姜汤，子默喝出了一身汗。陈老师说，节气里名字叫“小”的，出手不一定轻——小寒常常比大寒还冷。期末复习开始了，佳宜最怕手冷写不快。晚上她把陈老师教的“搓手焐眼”教给弟弟，两只手搓着搓着，就热了。',
   cover: {
     src: 'images/stories/29.webp',
-    alt: '寒冬清晨的小学校门口，呼出的白气和薄雾混在一起，孩子们裹着厚厚的棉袄围巾从校门往里走；近处一个扎羊角辫的女孩停下来搓手哈气，书包上挂着毛线球，路边的水洼结着白亮的冰',
+    alt: '小寒清晨的小学校门口，冻透的青灰色天上挂着淡淡的日头，地面结着白霜，穿米黄绗缝棉袄、厚围巾遮住半张脸的佳宜停下来对着双手哈气，身后同学们裹着棉袄、围巾和针织帽走进校门',
     description:
-      '中国北方小城的冬日清晨：校门口，孩子们穿着各色棉袄、戴着围巾帽子往里走，呼出的白气一团一团；一个扎羊角辫的女孩站住，两手搓着往嘴边哈气，围巾遮住了半张脸；路边的水洼结着白亮的冰，墙根有霜；天是那种冻透了的青灰色，太阳还没出来。冷冽、清亮、热气腾腾。',
+      '中国北方小城的凛冬清晨：校门口，孩子们裹着厚棉袄、戴着围巾和针织帽、穿着厚裤子和雪地靴往里走，呼出的白气一团一团；近处一个齐耳短发、别着黄色星星发卡、背着米色书包的女孩停下脚步，穿米黄绗缝棉袄、围一条厚厚的米色针织围巾把半张脸都埋起来，两只手凑在嘴边哈气，眼睛笑得弯弯的；路面结着白亮的冰，矮墙和光秃的树上凝着霜，天是冻透了的蓝灰色，太阳低低地挂着。冷冽、清亮、热气腾腾。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an early winter morning at a Chinese primary school gate. Children in thick padded coats, scarves and hats streaming in, warm breaths puffing; a braided girl pausing to rub her hands and blow on them, scarf over half her face; white glossy ice in roadside puddles, frost along the wall base; a frozen pale blue-grey sky, sun not yet up. Bitter cold, crisp, steaming with life, no readable text. 4:3."
   },

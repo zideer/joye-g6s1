@@ -9,9 +9,9 @@ export default {
     '九月一日，开学。佳宜升入六年级（3）班——北楼四层最东头的那间教室。爬了五年的楼梯，这天她第一次在窗边平视樟树的树顶：樟树从一把伞变成了一片海。第一节课，陈老师只问了一句话：“最后一年，你们想留下什么？”小队的回答各不相同，佳宜的问题是：六年级的问题，会不会不一样？',
   cover: {
     src: 'images/stories/01.webp',
-    alt: '九月清晨的四层教室窗口，一个扎马尾的女孩扶着窗台望向近处巨大的樟树树冠，绿浪一直铺到操场边，远处是城市和初升的太阳',
+    alt: '九月清晨的四层教室窗口，别着黄色星星发卡、背着米色书包的女孩扶着窗台，望向近处铺天盖地的樟树树冠，晨光穿过窗棂，课桌上摊着新本子，楼下操场上有背书包的小小身影',
     description:
-      '中国小学四层的教室窗口，九月清晨：一个扎马尾的女孩扶着窗台，近处的樟树树冠铺展成一片起伏的绿海，叶尖被朝阳镀亮；操场上有背着新书包的小人点，远处城市的楼顶上升起浅金色的天光；讲台旁放着粉笔盒，课桌上并排摆着新本子。明亮、庄重、带着开启感的画面。',
+      '中国小学四层的教室窗口，九月清晨：一个齐耳短发、别着黄色星星发卡的女孩背着米色书包，扶着窗台望向窗外；近处的大樟树树冠铺展成一片起伏的绿海，叶尖被朝阳镀亮；楼下操场上有背着新书包的小小身影，远处城市楼顶上升起浅金色的天光；窗边的课桌上摊着翻开的空白本子。明亮、庄重、带着开启感的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary-school classroom window on the fourth floor at early September morning. A ponytail girl leans at the sill, looking out; a huge camphor tree crown spreads like a green sea just outside, leaf tips gilded by sunrise; tiny figures with new schoolbags on the playground below, distant rooftops under a pale-gold sky; chalk box by the blackboard, fresh notebooks on desks. Bright, solemn, hopeful, no readable text. 4:3."
   },

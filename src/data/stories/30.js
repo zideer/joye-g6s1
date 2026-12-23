@@ -9,9 +9,9 @@ export default {
     '一月九日，复习周的周五。清和的错题本像一本装订好的书，佳宜的错题本抄得整齐工整，子默却在桌肚里掏出一堆“咸菜”——揉皱的旧卷子。清和帮他一张张抹平，分类，发现一个惊人的事实：子默的错不是一百种，是同一种，错了一百遍。子默先是红了脸，后来自己想通了：那我岂不是很专一？翻自己的错题本，佳宜也找到她反复踩的那两个坑：计算，和来不及。',
   cover: {
     src: 'images/stories/30.webp',
-    alt: '冬日教室里，课桌上摊着几本厚薄不一的错题本，一本工整得像印刷品，一本边缘卷曲；一个瘦男孩把几张揉皱的旧卷子在桌上一点点抹平，旁边一个壮实的男孩挠着头不好意思地笑，扎羊角辫的女孩俯身一起看',
+    alt: '冬日的教室里，桌上摊着一本工整的彩色标注错题本和一本卷了边的厚本子，几张揉皱的旧卷子上只有抽象记号和红勾，清和用铅笔压着卷子抹平，穿红色外套的男孩挠着头不好意思地笑，别着星星发卡的女孩指着红勾',
     description:
-      '中国小学的冬日教室：课桌一角堆着几本错题本，其中一本用不同颜色标注，字迹工整；几张揉皱发黄又抹平的旧试卷摊在旁边；一个瘦削的男孩用铅笔杆压着卷子边缘一点点抹平，手指修长；一个壮实的男孩挠着后脑勺，红着脸笑；扎羊角辫的女孩俯身凑近，指尖点着一行错题；窗外灰白的冬日光线。安静、认真、带一点窘迫的暖意。',
+      '中国小学的冬日教室：课桌上摊着两本错题本，一本工整，写满彩色的标注和横线，一本厚而旧；旁边是几张揉皱又抹平的旧卷子，上面只有抽象的记号和红勾；穿浅绿色开衫、内搭白衬衫、别蓝格发卡的清和俯身用铅笔压着纸边把卷子抹平；一个胖乎乎、短发竖起的男孩穿着红色拉链外套、内搭黄色太阳T恤、深蓝长裤，挠着头红着脸笑；别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩俯身凑近，伸手指着卷子上的红勾；窗外是灰白的冬日枝丫。安静、认真、带一点窘迫的暖意。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese classroom desk in winter. A stack of well-kept mistake notebooks, one neatly annotated in different colors; nearby several crumpled old test papers being flattened by a thin boy pressing their edges with a pencil; a sturdy boy scratching the back of his head, blushing and grinning; a braided girl leaning in, pointing at a red-marked problem; pale winter light from the window. Quiet, earnest, slightly embarrassed warmth, no readable text. 4:3."
   },

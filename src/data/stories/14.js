@@ -9,9 +9,9 @@ export default {
     '十一月七日，立冬。老话说“立冬补冬”，奶奶一早买回一兜青萝卜和一斤羊排，砂锅从晌午炖到傍晚。佳宜在厨房打下手，看见奶奶往汤里放了一小撮白胡椒。弟弟围着锅台转，问“冬天是秋天的哥哥还是弟弟”。饭桌上，热气把一家人的脸熏得红红的，爷爷说：天冷了，人就更愿意凑在一起。',
   cover: {
     src: 'images/stories/14.webp',
-    alt: '初冬傍晚的厨房，砂锅咕嘟咕嘟冒着白汽，奶奶系着围裙在灶台前，一个女孩在择青萝卜，一个两岁多的小男孩踮脚往锅里张望',
+    alt: '初冬傍晚的厨房，系着花围裙的奶奶在灶台前舀着冒白汽的砂锅，别着星星发卡的女孩在案板上切青萝卜，两岁多的弟弟踮着脚从台面边探头张望',
     description:
-      '中国普通人家的初冬厨房：一只砂锅在灶上咕嘟冒汽，白雾升腾；奶奶系着旧围裙，手持汤勺；一个扎马尾的六年级女孩在案板前切青萝卜；一个两岁多的小男孩踮着脚、扒着灶台边张望；窗外初冬的黄昏发蓝，玻璃上有一点水汽。温暖、烟火气、带笑意的画面。',
+      '中国普通人家的初冬厨房：一只砂锅在灶上咕嘟冒汽，白雾升腾；灰白头发盘成髻的奶奶系着花围裙、穿着棕色毛衣，手持汤勺；别着黄色星星发卡、穿米色开衫和黄色背带裙、袖子卷起的女孩在案板前切青萝卜；一个穿米色毛衣、土黄色棉马甲和棕色裤子的幼儿踮着脚，从台面左侧探头张望；周围摆着瓶瓶罐罐和碗，吊灯洒下暖光；窗外初冬的黄昏泛着蓝。温暖、烟火气、带笑意的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese family kitchen on an early-winter dusk. A clay pot bubbling on the stove with rising steam; grandmother in an old apron holding a ladle; a ponytail sixth-grade girl slicing green radish at the counter; a toddler on tiptoe peeking at the pot; blue winter dusk outside the window with a little condensation. Warm, homely, smiling, no readable text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '十一月二十二日，小雪。整整一天，天阴得像一口倒扣的锅，一片雪也没下来。傍晚五点半，楼下忽然有人喊：“下雪了！”全楼的孩子冲到院子里——不是雪，是稀稀的雪粒子，落在手心就化成一点凉。弟弟第一次见到雪，张嘴就说：“天上掉渣了。”雪只下了十分钟，地上一片白都没留下，可院子里的人，谁都没走。',
   cover: {
     src: 'images/stories/17.webp',
-    alt: '初冬傍晚的小区院子，灰蓝的天光里飘着稀稀的雪粒，一群孩子仰着脸伸出手，一个女孩蹲下来陪着小男孩接雪，路灯刚刚亮起',
+    alt: '初冬傍晚的小区院子，灰蓝的天里飘着细雪粒，别着星星发卡的女孩穿着米黄绗缝棉袄蹲下来，陪穿土黄色棉服、戴针织帽的弟弟伸手接雪，路灯刚亮，暖气窗一扇扇亮着',
     description:
-      '中国小区院子的初冬傍晚：铅灰色的天，细小的雪粒子稀疏地飘着；一群孩子仰着脸、伸着手，一个扎马尾的六年级女孩蹲在弟弟旁边，两人一起接雪；路灯刚亮，昏黄的光里能看见雪粒的轨迹；树下有干枯的草地和健身器材；楼上的窗户一扇扇亮起来。清冷、短暂、带着惊喜的画面。',
+      '中国小区院子的初冬傍晚：铅灰色的天，细小的雪粒子稀疏地飘着；一个齐耳短发、别着黄色星星发卡、穿米黄绗缝棉袄、围厚米色围巾的女孩蹲下身，伸手去接；旁边一个穿土黄色棉服和棉裤、戴土黄色针织帽、手套露着指头的幼儿也仰头伸着手；一盏路灯刚亮，昏黄的光里看得见雪粒；干枯的草地边是户外健身器材，楼上的窗户一扇扇亮起来。清冷、短暂、带着惊喜的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese residential courtyard at early-winter dusk. A lead-grey sky with sparse tiny snow grains falling; children tilt their faces and reach out hands; a ponytail sixth-grade girl crouches beside her toddler brother to catch snowflakes; a streetlamp just lit, yellow light revealing the flakes' paths; dry grass, exercise equipment, windows lighting up one by one. Chilly, fleeting, delighted, no readable text. 4:3."
   },

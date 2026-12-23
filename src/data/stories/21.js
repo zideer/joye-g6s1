@@ -9,9 +9,9 @@ export default {
     '十二月九日下午，学校艺术节。六（3）班四十个人，穿着整齐的白衬衫，在后台候场：清和把头点了四遍，子默上了三趟厕所，恒之的眼镜擦了又擦。上台才知道，灯光一亮，台下是黑的——看不见观众，反而就不怕了。唱到第二遍，子默差点又抢拍，是清和的一口气把他拉住。唱完的那一刻，黑黑的台下忽然有人大喊“姐姐”，是弟弟。名次没评，音乐老师只说了一句：今天四十个人，只有一次呼吸。',
   cover: {
     src: 'images/stories/21.webp',
-    alt: '小学礼堂的舞台上，两排孩子穿着白衬衫站在暖黄的灯光里齐声歌唱，红色丝绒幕布半开，台下黑黑的观众席里，一个小男孩被妈妈抱着，正朝台上挥着胖胖的手',
+    alt: '小学礼堂的舞台上，褪色红丝绒幕布半开，两排穿白衬衫、深蓝裤子的孩子站在暖黄灯光里齐声歌唱，别着星星发卡的女孩站在最前排中间，台下妈妈抱着穿土黄棉服的弟弟挥手，侧幕的绿罩衣老师静静看着',
     description:
-      '中国小学的旧礼堂：褪色的红丝绒幕布半开，木地板的舞台被暖黄的顶灯照亮，两排穿白衬衫的孩子站得整整齐齐，张开嘴在唱；一个扎羊角辫的女孩站在后排，眼睛望着远处；台下是黑黑的一片观众席，隐约看得见一排排木椅子的轮廓，前排有个被妈妈抱着的两岁小男孩，胖手举得高高的；侧幕边上，一位穿绿罩衣的老师倚墙站着。庄重、温暖、屏着呼吸的时刻。',
+      '中国小学的旧礼堂：褪色的红丝绒幕布半开，木地板的舞台被暖黄的灯光照亮，几排孩子全都穿着白衬衫，下配深蓝长裤或深蓝百褶裙，站得整整齐齐地张口歌唱；别着黄色星星发卡、穿白衬衫和深蓝百褶裙的女孩站在最前排中间，和同学们一起唱；戴圆框眼镜的男孩站在左边，胖胖的、短刺头的男孩站在右边；台下前排，梳低发髻穿米色开衫的妈妈抱着穿土黄色棉服的小弟弟，他朝台上挥手；侧幕边，穿绿罩衣、齐肩黑发的老师静静地看着。庄重、温暖、屏着呼吸的时刻。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, an old Chinese primary school auditorium in winter. Faded red velvet curtains half open; two rows of children in white shirts singing under warm yellow stage lights; a braided girl in the back row looking into the distance; the audience area dark, rows of wooden chairs faintly visible; in the front, a mother holding a two-year-old boy who waves his chubby hand toward the stage; by the side curtain, a teacher in a green smock leans against the wall. Solemn, warm, breath-held moment, no readable text. 4:3."
   },

@@ -9,9 +9,9 @@ export default {
     '十二月一日，弟弟于清华整两岁半。他的问题本换到了第二册，句子从“是什么”长成了“为什么”和“因为……所以……”。晚饭后他爬上小凳子给全家“上课”，用粉笔头教奶奶认“人”字，讲姐姐的教室“高，所以看得远”。佳宜忽然发现：自己的两岁半在照片里，弟弟的两岁半正在眼前——一个问题一个答案地，长大。',
   cover: {
     src: 'images/stories/19.webp',
-    alt: '冬夜温暖的客厅里，一个两岁多的小男孩站在小板凳上“上课”，举着小手指向墙壁上的小写字板，全家坐在沙发上笑，一个女孩帮他扶着凳子',
+    alt: '冬夜温暖的客厅里，穿米色毛衣的两岁多弟弟站在小木凳上举着粉笔“上课”，墙上小木框黑板上只有歪歪扭扭的粉笔圈圈，全家笑得前仰后合，别着星星发卡的女孩跪在旁边扶着凳子',
     description:
-      '中国家庭的冬夜客厅：一个两岁半的小男孩站在小板凳上，一本正经地当“老师”，手里捏着粉笔头，身后墙上一块小黑板写着歪歪的大字；全家——爷爷奶奶、爸爸妈妈、六年级姐姐——坐在沙发上笑得前俯后仰；姐姐一只手帮他扶着凳子；茶几上有问题本和水果；窗外冬夜深蓝。温馨、欢乐、热闹的画面。',
+      '中国家庭的冬夜客厅：一个穿米色针织毛衣和棕色裤子的幼儿站在小木凳上，一本正经地当“老师”，手里捏着一小截粉笔，身后墙上挂着一块小木框黑板，上面只有歪歪扭扭的粉笔圈圈和曲线；全家围坐笑得前仰后合——白发爷爷穿绿色毛衣、奶奶穿花针织开衫拍着手、戴眼镜穿浅蓝卫衣的爸爸、梳低发髻穿米色开衫的妈妈捧着杯子，别着星星发卡、穿米色开衫和黄色背带裙的姐姐跪在旁边扶着凳子；茶几上摊着画着淡线的本子和一盘橘子、梨；台灯暖黄，窗外冬夜深蓝。温馨、欢乐、热闹的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese family living room on a winter night. A two-and-a-half-year-old boy stands on a stool playing 'teacher', chalk stub in hand, a small blackboard behind him with big wobbly characters; the whole family — grandparents, parents, the sixth-grade sister — sit on the sofa laughing; the sister steadies his stool with one hand; question notebooks and fruit on the coffee table; deep blue winter night outside. Cozy, joyful, lively, no readable text. 4:3."
   },

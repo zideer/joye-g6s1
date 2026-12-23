@@ -9,9 +9,9 @@ export default {
     '十二月二十九日，班会发下初中入学意向表：青禾一中，还是实验中学？教室一下炸了锅，小队五个人问下来，去哪儿都有。佳宜家昨晚开会到十点，妈妈列了一张对比表，爸爸只说：路是你自己的，选你走得动的。周末她亲自坐了一趟七路车，晃了四十分钟到实验中学门口，又晃了四十分钟回来。今天下午，她在表上端端正正写下了自己的名字和“青禾一中”。',
   cover: {
     src: 'images/stories/27.webp',
-    alt: '冬日教室里，一个扎羊角辫的女孩伏在课桌上，面前摊着一张盖了红章的表，她握着笔正一笔一画地填写；四周的同学们也都在低头填表，窗外的樟树枝丫光秃秃的，阳光斜斜地落进来',
+    alt: '冬日午后的教室里，别着星星发卡的女孩伏在课桌上，一笔一画地填写一张盖了红章的表格，身旁压着一支备用铅笔；戴圆框眼镜的男孩、扎低辫子的女孩、穿红色外套的男孩和清和都在低头填表，程野站在桌边，窗外樟树光秃秃的',
     description:
-      '中国小学冬日的教室：孩子们都在低头填写一张表格，笔尖沙沙；一个扎羊角辫的女孩写得很用力，纸上还压着一支备用的铅笔；桌面木纹磨得发亮；窗外的樟树光秃秃的，冬天下午的阳光斜斜切进来，落在她的纸上；黑板边缘还留着半个没擦净的字。安静、郑重、像一次小小的成年礼。',
+      '中国小学冬日的教室：孩子们都在低头填写一张只有淡淡横线和红色圆章的表格，笔尖沙沙；别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩写得很用力，纸上压着一支备用的铅笔；左边戴圆框眼镜、穿橙色毛衣的男孩；扎两条低辫子、系红头绳、穿淡紫色毛衣的女孩；穿红色拉链外套、内搭黄色T恤的男孩；穿浅绿色开衫、别蓝格发卡的清和；右边站着穿海军领外套的程野；还有一个穿蓝色毛衣的男孩也在写；黑板只剩擦过的粉笔痕，窗外樟树光秃秃的，冬天下午的低阳斜斜落在课桌上。安静、郑重、像一次小小的成年礼。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school classroom in winter afternoon. Children bent over a form at their desks, pens scratching; a braided girl writing with great care, a spare pencil lying on the paper; the desk wood polished and worn; bare camphor branches outside the window, low winter sunlight slanting across her paper; a half-erased character on the chalkboard edge. Quiet, solemn, like a small coming-of-age moment, no readable text. 4:3."
   },

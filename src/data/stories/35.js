@@ -9,9 +9,9 @@ export default {
     '一月十六日，结业式。奖状一张张发下去，清和报出问题银行的期末账目；陈老师给每人发了一张“问题存单”，背面抄着你问得最好的三个问题。她重提开学第一天的老问题：最后一年，你们想留下什么？五个人的回答都变了——留下的原来都在自己身上。佳宜把回信递给了她。寒假作业只有一样：把这一年问得最好的一个问题带来。六年级，过了一半。',
   cover: {
     src: 'images/stories/35.webp',
-    alt: '冬日结业式的教室，黑板上写着大大的“寒假”两个字，旁边画着一颗苔花；孩子们捧着奖状和一张小小的存单，扎羊角辫的女孩把一只信封递给穿绿罩衣的老师，窗外的樟树在冬天的阳光里静静立着',
+    alt: '冬日结业式的教室，黑板上用粉笔画着一株长在石头上的苔花、几朵雪花、一盏灯笼和一个问号，别着星星发卡的女孩双手把一只白信封递给穿绿罩衣的老师，恒之和子默捧着空白的奖状，程野、清和、依菡站在两旁',
     description:
-      '中国小学的冬日结业式：黑板上“寒假”两个大字旁边，有人画了一小片石头上的苔花；孩子们举着奖状，有的在读手里的小纸条；一个扎羊角辫的女孩双手把一只白信封递给穿绿罩衣的老师，老师微微低头来接；窗外的樟树光秃着枝丫，冬天清亮的阳光铺进教室。郑重、温暖、又松了一口气的气氛。',
+      '中国小学的冬日结业式：黑板上只有粉笔画——一株长在小石头上的苔花、几朵雪花、一盏灯笼和一个大大的问号，没有字；教室中央，别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩双手把一只空白的白信封递过去，微低着头；穿浅绿罩衣、齐肩黑发、戴眼镜的陈老师身体微微前倾，双手来接，温暖而动容；周围十一岁的同学们穿着冬日的毛衣和开衫，捧着空白的奖状和小纸条：左边戴圆框眼镜、穿橙色毛衣的恒之，右边穿红色拉链外套、内搭黄色T恤、深蓝长裤的子默，扎两条低辫子系红头绳、穿淡紫色毛衣的依菡，别蓝格发卡、穿浅绿色开衫的清和，和又高又瘦、穿海军领外套的程野；窗外光秃的樟树立在冬天清亮的阳光里。郑重、温暖、又松了一口气的气氛。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school classroom on the last day of the term in winter. Two big characters on the chalkboard with a tiny moss-flower drawing on a stone beside them; children holding certificates, some reading small paper slips; a braided girl offering a white envelope with both hands to a teacher in a green smock, the teacher leaning slightly to receive it; a bare camphor tree outside, clear winter sunlight across the room. Solemn, warm, a breath let go, no readable text. 4:3."
   },

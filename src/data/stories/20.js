@@ -9,9 +9,9 @@ export default {
     '十二月五日，班会宣布下周二是学校艺术节，六（3）班合唱袁枚的《苔》。分声部时佳宜被分进低声部，心里有点闷：高声部亮得像太阳，低声部闷在底下，连自己都听不真切。第一次合练乱成一锅粥：恒之坠调，子默抢拍，全班像一列脱轨的小火车。音乐老师不纠正音高，只让大家把呼吸找齐。晚上佳宜把《苔》念给弟弟听，弟弟按住她的指尖说：那就开一朵小米粒的花。',
   cover: {
     src: 'images/stories/20.webp',
-    alt: '冬日午后的音乐教室里，一群小学生分两排站着练合唱，一个扎羊角辫的女孩在低声部轻声歌唱，窗玻璃上蒙着水汽，上面画着一块石头和一片青绿的小点',
+    alt: '冬日午后的音乐教室里，旧钢琴漆掉了一块，孩子们分排站着练合唱，别着星星发卡的女孩闭眼轻唱，戴圆框眼镜的男孩皱着眉，穿红色外套的男孩扬着下巴，起雾的窗玻璃上画着一块石头和青绿小点',
     description:
-      '冬日午后的中国小学音乐教室：旧钢琴的漆掉了一块，两排孩子站得不太整齐，一个扎羊角辫的女孩半垂着眼轻轻张口；她身旁戴蓝圆框眼镜的男孩皱着眉看谱，后排一个壮实的男孩把下巴扬得很高；玻璃窗上蒙着薄薄的水汽，有人用手指画了一块石头，石头底下点着一片青绿的小点；窗外的枝丫光秃秃地戳在灰白天上。安静、微暖、有点笨拙的认真。',
+      '冬日午后的中国小学音乐教室：旧立式钢琴的漆掉了一块，琴架上摊着五线谱；孩子们站成几排唱歌，别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩闭着眼轻轻张口；她身旁戴圆框眼镜、穿橙色毛衣的男孩皱着眉；一个穿红色拉链外套、内搭黄色T恤、穿深蓝长运动裤的男孩把下巴扬得很高；扎两条低辫子、穿淡紫色毛衣的女孩和别蓝格发卡的女孩也站在队伍里；起雾的玻璃窗上，有人用手指画了一块灰色的石头和青绿的小点；窗外的枝丫光秃秃地立在灰色的天上。安静、微暖、有点笨拙的认真。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school music room in winter. An old piano with chipped lacquer; two rows of children singing, slightly out of line; a braided girl singing softly in the lower voice part, eyes half closed; a boy with round blue-rimmed glasses frowning at sheet music; a big boy behind lifting his chin proudly; fogged window with a finger-drawn stone and tiny green moss dots beneath it; bare branches against a pale grey sky outside. Quiet, warm, earnestly clumsy, no readable text. 4:3."
   },

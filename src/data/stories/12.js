@@ -9,9 +9,9 @@ export default {
     '十月三十一日，小学最后一次运动会。子默最后一投，九米九八——离十米差两厘米，他自己先笑出了声；依菡三跳没跳砸，全班给她鼓掌；恒之按配速跑完二百米；程野的八百米跑成了一匹海边的马。四百米，佳宜在最后一百米超了一个人；接力最后一棒，她接棒时脚下一滑，稳住了，守住了第三名。看台栏杆外，弟弟举着小旗子喊“姐姐加油”。',
   cover: {
     src: 'images/stories/12.webp',
-    alt: '秋日午后的操场看台边，一个扎马尾的女孩握着接力棒冲过终点线，看台栏杆外一个两岁多的小男孩被妈妈抱着，高举一面小旗子，全班在跑道边欢呼',
+    alt: '秋日午后的运动会，别着星星发卡的女孩握着接力棒冲刺，穿红色外套的男孩举着拳头，戴圆框眼镜的男孩夹着本子拍手，看台栏外妈妈抱着举小红旗的弟弟，彩旗一路拉到天边',
     description:
-      '中国小学秋季运动会的高潮瞬间：红色跑道上，一个扎马尾的六年级女孩攥着接力棒冲来，脸上是拼尽全力的表情；跑道边全班同学跳着喊；看台栏杆外，妈妈抱着一个两岁多的小男孩，他举着一面小红旗，脸蛋红扑扑；远处实心球区、跳远沙坑都有人影；天空高蓝，彩旗一路拉到天边。热烈、动人、带着少年的汗光。',
+      '中国小学秋季运动会的高潮瞬间：红色跑道上，一个别着黄色星星发卡、穿白色短袖和黄色背带裙的女孩攥着接力棒向前冲刺；跑道边穿红色拉链外套的男孩举着拳头，戴圆框眼镜、穿橙色毛衣的男孩夹着本子鼓掌，扎两条低辫子、穿淡紫上衣的女孩和穿浅绿上衣、别蓝格发卡的女孩也在一旁加油；看台栏杆外，梳低发髻的妈妈穿着米色开衫，抱着穿土黄色棉服、戴针织帽的小弟弟，他挥着一面小红旗；远处运动场上有小小的人影；天空高蓝，彩旗一路拉到天边。热烈、动人、带着少年的汗光。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, the climax of a Chinese primary-school autumn sports day. On the red track a ponytail sixth-grade girl sprints with a relay baton, face full of effort; classmates leap and cheer along the lane; beyond the railing a mother holds a toddler waving a tiny red flag, cheeks flushed; shot-put and long-jump areas with small figures in the distance; high blue autumn sky and strings of colorful pennants. Passionate, moving, youthful, no readable text. 4:3."
   },

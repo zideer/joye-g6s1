@@ -9,9 +9,9 @@ export default {
     '十二月二十五日，班里忽然流行起平安果：彩纸包的、亮盒装的，桌上摆得像个小果园。子默搬来一个大苹果炫耀，清和只说了一句：苹果是苹果，纸是纸。佳宜用旧挂历纸包了三个苹果，一个送给朵朵，朵朵回赠她一个自己画的纸苹果。放学前，陈老师把收到的平安果分给了传达室爷爷、食堂阿姨和扫走廊的奶奶。晚上，奶奶把霜打过的小苹果上锅蒸，说：霜不是来找苹果麻烦的，是来给它加糖的。',
   cover: {
     src: 'images/stories/26.webp',
-    alt: '冬日教室的课桌上摆着几个包着彩纸的苹果，一个扎羊角辫的女孩正用旧挂历纸包一只红苹果，彩色挂历纸上印着山水画；旁边一个两岁多的小男孩踮脚扒着桌沿，好奇地盯着没拆封的苹果',
+    alt: '冬日午后的家里桌前，别着星星发卡的女孩用印着山水画的旧挂历纸包一只红苹果，妈妈捏着红线，两岁多的弟弟踮着脚把一只红苹果凑近鼻尖，竹篮里放着两只带霜的红苹果',
     description:
-      '中国小学冬日的教室一角：课桌上散着彩纸、丝带和几个纸包的苹果；一个扎羊角辫的女孩用印着山水画的旧挂历纸细心地包一只红苹果，纸角折得整整齐齐；窗边有同学互相比较各自的彩纸苹果；桌旁一个跟着妈妈来接姐姐的两岁多小男孩踮着脚，鼻尖快贴到苹果上；窗外是冬天蓝色的晴空和光秃的枝丫。温暖、朴素、带一点节日的小雀跃。',
+      '中国家庭的冬日午后：窗外的枝丫光秃秃地映在蓝天上；桌边，别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩正用一页印着青绿山水画的旧挂历纸细心地包一只红苹果，纸角折得整整齐齐，红色棉线绕在旁边；梳低发髻、穿米色开衫的妈妈手里拿着红线；一个穿米色针织毛衣、土黄色棉马甲和灰棕色裤子的幼儿踮着脚靠在边桌上，把一只红苹果凑到鼻子前闻；竹篮里放着两只带霜的红苹果，桌上散着几张山水画纸页。温暖、朴素、带一点节日的小雀跃。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school classroom in winter. On a desk: colored wrapping paper, ribbons, and several paper-wrapped apples; a braided girl carefully wrapping a red apple in an old wall-calendar page printed with a Chinese landscape painting, folding the corners neatly; classmates by the window comparing their wrapped apples; a two-year-old boy on tiptoe, his nose close to an apple; blue winter sky and bare branches outside. Warm, plain, a little festive flutter, no readable text. 4:3."
   },

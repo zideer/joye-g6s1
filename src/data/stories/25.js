@@ -9,9 +9,9 @@ export default {
     '十二月二十二日，冬至。正午十二点，全班到操场上量这一年最后一根影子。恒之站直，米尺拉过去，佳宜报出读数：一百八十六点五厘米——他预报的一百八十六，误差半厘米。春分八十一厘米半，夏至四十三，秋分八十一，冬至一百八十六厘米半：一年的影子连成一条线，落下去，又起来。陈老师说：影子最长的一天，白天最短；可从明天起，光一天比一天多。晚上家里包饺子，弟弟在路灯下踩影子，问：夏天，影子短短的？',
   cover: {
     src: 'images/stories/25.webp',
-    alt: '冬日正午的操场上，一个戴蓝框眼镜的男孩挺直站在阳光下，他的影子被拉得又长又清楚，几个同学蹲在地上拉米尺测量，扎羊角辫的女孩端着本子记录，冬天低低的太阳把所有人的影子都拉长了',
+    alt: '冬日正午的操场上，穿橙色棉服、围灰围巾的男孩挺直站着，穿浅绿棉服的女孩蹲着按着他脚跟的黄色胶带，穿红色棉服的男孩在远处弯腰看，别着星星发卡的女孩跪在地上往本子上记',
     description:
-      '中国小学的冬日操场：中午的太阳低低挂在南边，亮却不暖；一个戴蓝圆框眼镜的男孩站得笔直，影子长长地铺在水泥地上，几乎是他身高的两倍；一个扎羊角辫的女孩蹲在旁边读米尺上的刻度，本子摊在膝盖上；一个大嗓门的男孩按着米尺的另一头；旁边还有单杠和篮球架，影子也都拖得老长；远一点的地方，穿绿罩衣的老师抱着手臂看。清冷、明亮、带一点仪式的认真。',
+      '中国小学的冬日操场：正午的太阳低低挂着，天是清透的浅蓝，树都光秃秃的；一个戴圆框眼镜、穿橙色棉服、围灰色围巾的男孩站得笔直；穿浅绿棉服、别蓝格发卡、戴眼镜的清和蹲在他脚边，用黄色胶带压住他的脚跟；远处穿红色棉服、深蓝裤子的男孩弯着腰看；别着黄色星星发卡、穿米黄绗缝棉袄、围米色围巾的女孩跪在地上往本子上记；远处穿绿色棉服的老师抱着手臂站着；篮球架、单杠和围栏都在，影子拖得很长。清冷、明亮、带一点仪式的认真。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a Chinese primary school playground at winter noon. The low sun hangs in the south, bright but cold; a boy with round blue-rimmed glasses stands very straight, his shadow stretched long on concrete, nearly twice his height; a braided girl crouches reading a tape measure, notebook on her knee; a big boy holds the other end of the tape; horizontal bar and basketball hoop with long shadows too; a teacher in a green smock watching from a distance, arms folded. Crisp, bright, quietly ceremonial, no readable text. 4:3."
   },

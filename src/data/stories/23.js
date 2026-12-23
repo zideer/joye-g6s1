@@ -9,9 +9,9 @@ export default {
     '十二月十四日，星期天。妈妈翻柜子，翻出一包我从小到大的旧毛衣：一岁那件小的像只手套，三岁那件袖口沾着颜料，四年级那件肘上织过补丁——都小了。妈妈决定拆。一根线头拉出来，整件毛衣簌簌地往回退，退成一小团又一小团的线。弟弟抢着绕线球，奶奶用蒸锅的热气把弯线熏直，妈妈重新起针，织给弟弟。我留下了一岁那件，塞进成长档案袋。晚上我明白：旧东西不是旧的，是还没轮到下一个人用。',
   cover: {
     src: 'images/stories/23.webp',
-    alt: '冬日温暖的客厅里，妈妈坐在沙发上抽着一件小毛衣的线头，毛线一路退成弯弯曲曲的线，一个扎羊角辫的女孩跪在地毯上绕线团，两岁多的小男孩把一件袖珍小毛衣套在手上装作猫爪，奶奶在旁边笑着看',
+    alt: '冬日午后的客厅里，妈妈坐在沙发上拆着一件旧小毛衣，线一路退开，别着星星发卡的女孩跪在地毯上绕着大大的米色线团，两岁多的弟弟捧着一团线，奶奶在藤椅上笑，饼干盒里装满彩色线团',
     description:
-      '冬日午后的中国家庭客厅：暖气片上烘着小袜子，窗玻璃有冰花；妈妈坐着，从一个线头轻轻一拉，一件小毛衣一路退回成弯弯的线；扎羊角辫的女孩跪在地毯上，两手撑着一支线，绕出歪歪扭扭的毛线团；两岁多的小男孩把一件袖珍小毛衣套在手掌上，举起来装猫爪；白发奶奶坐在旁边的藤椅上笑着；茶几上放着一只旧饼干盒，里面是花花绿绿的线团。温暖、慢、带着旧毛线的气味。',
+      '冬日午后的中国家庭客厅：暖气片上烘着小袜子，窗玻璃上结着霜花；梳低发髻、穿米色开衫的妈妈坐在沙发上，把一件旧的小针织毛衣慢慢拆开；别着黄色星星发卡、穿米色开衫和黄色背带裙的女孩跪在地毯上，两手绕着很大的米色毛线球；一个穿米色针织毛衣和棕色裤子的小男孩站着，双手捧着一团线；白发的奶奶坐在藤椅上笑得眯起眼；茶几上一只铁皮盒里装满花花绿绿的线团；午后的阳光斜斜照进来。温暖、慢、带着旧毛线的气味。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, a cozy Chinese living room in winter. Frost patterns on the window, socks drying on the radiator; a mother gently pulling a yarn end so a small sweater unravels into curly strands; a braided girl kneeling on the rug winding a lopsided yarn ball; a toddler wearing a tiny sweater sleeve on his hand like a cat paw, raising it up; a white-haired grandmother laughing in a rattan chair; an old biscuit tin full of colorful yarn balls on the tea table. Warm, slow, faint smell of old wool, no readable text. 4:3."
   },

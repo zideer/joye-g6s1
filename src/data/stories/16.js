@@ -9,9 +9,9 @@ export default {
     '十一月十六日，全家回老家。村里修路，老屋那只老柜子要搬到城里。柜子最底下的抽屉里，翻出爷爷的小学算术本、一只铁皮文具盒、一张黑白毕业照——还有一道六十年前没做完的“鸡兔同笼”。佳宜当场的解法让爷爷笑了，爷爷却说：“不是厉害，是现在的你，比当年的我多学了六十年。”柜子装上车，爷爷摸着柜门说：跟我走吧。',
   cover: {
     src: 'images/stories/16.webp',
-    alt: '初冬的老屋堂屋里，一只深色的老木柜敞着门，白发老人和一个女孩蹲在柜前翻旧本子，地上摊着一张黑白毕业照和一只铁皮文具盒，一个幼儿在门口追鸡',
+    alt: '初冬的老屋堂屋里，穿深色棉衣的白发爷爷坐在凳上笑，深棕色的老木柜敞着门，别着星星发卡的女孩跪在柜前翻一本发黄的旧本子，地上摆着黑白老照片、铁皮文具盒和木刨，门口一个幼儿追着两只鸡',
     description:
-      '中国乡村老屋的堂屋：一只深棕色老木柜门敞开着，抽屉里露出旧本子和纸张；白发老人与扎马尾的女孩蹲在柜前，翻着一本发黄的算术本；地砖上摊着一张小小的黑白毕业照、一只掉漆的铁皮文具盒和一把木刨；门口阳光下，一个幼儿在追鸡；窗外是初冬的田地和灰瓦屋檐。温暖、怀旧、带岁月重量的画面。',
+      '中国乡村老屋的堂屋：一只深棕色老木柜门敞开着；白发爷爷穿深色棉衣坐在木凳上，笑眯眯地看着；别着黄色星星发卡、穿米色开衫、黄色背带裙、围着米色围巾的女孩跪在柜前，翻着一本发黄、只有淡淡铅笔痕迹的旧本子；地砖上摆着一张黑白毕业照、一只掉漆的铁皮文具盒、一把木刨和一只木盒；门口阳光下，一个穿土黄色棉服、戴针织帽的幼儿在追两只鸡；窗外是灰瓦屋顶、光秃的树和冬天的日头。温暖、怀旧、带岁月重量的画面。',
     prompt:
       "Warm children's picture-book illustration, soft gouache textures, the main hall of a Chinese rural old house in early winter. A deep-brown old wooden cabinet stands open, old notebooks and papers showing in its drawer; a white-haired grandfather and a ponytail girl crouch before it over a yellowed arithmetic notebook; on the brick floor a small black-and-white graduation photo, a chipped tin pencil case, and a carpenter's plane; by the door in sunlight a toddler chases chickens; wintry fields and grey tiles beyond. Warm, nostalgic, quietly weighted, no readable text. 4:3."
   },
